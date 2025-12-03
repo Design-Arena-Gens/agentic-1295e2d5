@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  font-family: "Space Grotesk", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background-color: #050510;
+}
+
+body {
+  @apply bg-midnight text-white antialiased;
+}
+
+::selection {
+  background-color: rgba(242, 127, 255, 0.4);
+  color: #ffffff;
+}
+
+.glass-card {
+  @apply border border-white/10 bg-white/5 backdrop-blur-lg rounded-3xl shadow-2xl shadow-black/30;
+}
+
+.section-title {
+  @apply text-3xl md:text-4xl font-semibold tracking-tight text-white drop-shadow-[0_0_45px_rgba(160,124,255,0.35)];
+}
+
+.code-block {
+  @apply bg-black/55 border border-white/10 rounded-2xl p-4 text-sm font-mono leading-relaxed text-white/90 overflow-x-auto shadow-lg shadow-black/30;
+}
+
+.demo-card {
+  @apply relative overflow-hidden rounded-3xl border border-white/15 bg-white/10 shadow-2xl shadow-black/40 backdrop-blur-xl;
+}
+
+.glow-orb {
+  position: absolute;
+  width: 240px;
+  height: 240px;
+  background: radial-gradient(circle at center, rgba(50, 245, 200, 0.5), rgba(10, 10, 27, 0));
+  filter: blur(60px);
+  mix-blend-mode: screen;
+  pointer-events: none;
+}
